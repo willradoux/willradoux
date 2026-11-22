@@ -6,4 +6,4 @@ Front-end is home. TypeScript and JavaScript with React, Next.js, Vite, Tailwind
 
 Java is where I go deeper. Data structures, design patterns, architecture and building software that holds up. On the ecosystem side: Spring Boot, Spring Security, JPA, Flyway and PostgreSQL.
 
-Go is for fun. Small tools, CLIs and side projects, mostly with the standard library.
+Golang is for fun. Small tools, CLIs and side projects, mostly with the standard library.
