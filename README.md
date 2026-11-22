@@ -1,9 +1,9 @@
 Technology only makes sense when it makes people's lives easier.
 
-I'm a Front-end Developer and Software Engineering student with 5+ years of experience in Web Design and UX/UI Design.
+I'm a Front-end Developer and Software Engineering student with 5+ years of experience in Web Design and UX/UI Design. I started in design and ended up writing code because I wanted to build the things I was drawing.
 
-I build responsive, accessible and polished interfaces using JavaScript, TypeScript, React and Tailwind CSS, with a strong focus on usability, animations, design systems and user experience.
+Front-end is home. TypeScript and JavaScript with React, Next.js, Vite, Tailwind and Motion, always with accessibility in mind.
 
-My design background directly influences the way I develop: I care about how a product feels, communicates and works for real people, not just the code behind the interface.
+Java is where I go deeper. Data structures, design patterns, architecture and building software that holds up. On the ecosystem side: Spring Boot, Spring Security, JPA, Flyway and PostgreSQL.
 
-I enjoy turning ideas into digital experiences with personality, attention to detail and purpose.
+Go is for fun. Small tools, CLIs and side projects, mostly with the standard library.
