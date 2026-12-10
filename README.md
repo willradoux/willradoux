@@ -1,5 +1,10 @@
 ## Willian Figueiredo
 
+[![LINKEDIN](https://img.shields.io/badge/Willian%20Figueiredo-000000?style=flat&logo=data:image/svg+xml;base64,PHN2ZyBmaWxsPSJ3aGl0ZSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgMjQgMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI%2BPHRpdGxlPkxpbmtlZEluPC90aXRsZT48cGF0aCBkPSJNMjAuNDQ3IDIwLjQ1MmgtMy41NTR2LTUuNTY5YzAtMS4zMjgtLjAyNy0zLjAzNy0xLjg1Mi0zLjAzNy0xLjg1MyAwLTIuMTM2IDEuNDQ1LTIuMTM2IDIuOTM5djUuNjY3SDkuMzUxVjloMy40MTR2MS41NjFoLjA0NmMuNDc3LS45IDEuNjM3LTEuODUgMy4zNy0xLjg1IDMuNjAxIDAgNC4yNjcgMi4zNyA0LjI2NyA1LjQ1NXY2LjI4NnpNNS4zMzcgNy40MzNjLTEuMTQ0IDAtMi4wNjMtLjkyNi0yLjA2My0yLjA2NSAwLTEuMTM4LjkyLTIuMDYzIDIuMDYzLTIuMDYzIDEuMTQgMCAyLjA2NC45MjUgMi4wNjQgMi4wNjMgMCAxLjEzOS0uOTI1IDIuMDY1LTIuMDY0IDIuMDY1em0xLjc4MiAxMy4wMTlIMy41NTVWOWgzLjU2NHYxMS40NTJ6TTIyLjIyNSAwSDEuNzcxQy43OTIgMCAwIC43NzQgMCAxLjcyOXYyMC41NDJDMCAyMy4yMjcuNzkyIDI0IDEuNzcxIDI0aDIwLjQ1MUMyMy4yIDI0IDI0IDIzLjIyNyAyNCAyMi4yNzFWMS43MjlDMjQgLjc3NCAyMy4yIDAgMjIuMjIyIDBoLjAwM3oiLz48L3N2Zz4=)](https://www.linkedin.com/in/willianfigueiredodev/)
+[![PORTFOLIO](https://img.shields.io/badge/willradoux.com-000000?style=flat&logo=vercel&logoColor=white)](https://willradoux.com)
+[![X](https://img.shields.io/badge/willradoux-000000?style=flat&logo=x&logoColor=white)](https://x.com/willradoux)
+[![INSTAGRAM](https://img.shields.io/badge/willianradoux-000000?style=flat&logo=instagram&logoColor=white)](https://www.instagram.com/willianradoux/)
+
 Software Engineer full stack, de Salvador. Vim do design, com mais de 5 anos de UI/UX, e hoje crio produtos e aplicações que resolvem problemas reais de comunidades, da interface ao deploy.
 
 Tecnologia só faz sentido quando facilita a vida das pessoas.
@@ -35,9 +40,3 @@ Tecnologia só faz sentido quando facilita a vida das pessoas.
 ![AI-ASSISTED DEVELOPMENT](https://img.shields.io/badge/ai--assisted_development-000000?style=for-the-badge)
 ![CONTEXT ENGINEERING](https://img.shields.io/badge/context_engineering-000000?style=for-the-badge)
 ![AGENT ORCHESTRATION](https://img.shields.io/badge/agent_orchestration-000000?style=for-the-badge)
-
-#### Contato
-
-[![LINKEDIN](https://img.shields.io/badge/Willian%20Figueiredo-000000?style=flat&logo=data:image/svg+xml;base64,PHN2ZyBmaWxsPSJ3aGl0ZSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgMjQgMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI%2BPHRpdGxlPkxpbmtlZEluPC90aXRsZT48cGF0aCBkPSJNMjAuNDQ3IDIwLjQ1MmgtMy41NTR2LTUuNTY5YzAtMS4zMjgtLjAyNy0zLjAzNy0xLjg1Mi0zLjAzNy0xLjg1MyAwLTIuMTM2IDEuNDQ1LTIuMTM2IDIuOTM5djUuNjY3SDkuMzUxVjloMy40MTR2MS41NjFoLjA0NmMuNDc3LS45IDEuNjM3LTEuODUgMy4zNy0xLjg1IDMuNjAxIDAgNC4yNjcgMi4zNyA0LjI2NyA1LjQ1NXY2LjI4NnpNNS4zMzcgNy40MzNjLTEuMTQ0IDAtMi4wNjMtLjkyNi0yLjA2My0yLjA2NSAwLTEuMTM4LjkyLTIuMDYzIDIuMDYzLTIuMDYzIDEuMTQgMCAyLjA2NC45MjUgMi4wNjQgMi4wNjMgMCAxLjEzOS0uOTI1IDIuMDY1LTIuMDY0IDIuMDY1em0xLjc4MiAxMy4wMTlIMy41NTVWOWgzLjU2NHYxMS40NTJ6TTIyLjIyNSAwSDEuNzcxQy43OTIgMCAwIC43NzQgMCAxLjcyOXYyMC41NDJDMCAyMy4yMjcuNzkyIDI0IDEuNzcxIDI0aDIwLjQ1MUMyMy4yIDI0IDI0IDIzLjIyNyAyNCAyMi4yNzFWMS43MjlDMjQgLjc3NCAyMy4yIDAgMjIuMjIyIDBoLjAwM3oiLz48L3N2Zz4=)](https://www.linkedin.com/in/willianfigueiredodev/)
-[![PORTFOLIO](https://img.shields.io/badge/willradoux.com-000000?style=flat&logo=vercel&logoColor=white)](https://willradoux.com)
-[![INSTAGRAM](https://img.shields.io/badge/willianradoux-000000?style=flat&logo=instagram&logoColor=white)](https://www.instagram.com/willianradoux/)
