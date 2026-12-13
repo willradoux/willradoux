@@ -27,7 +27,7 @@ Technology only makes sense when it makes people's lives easier.
 
 ![TYPESCRIPT](https://img.shields.io/badge/typescript-000000?style=for-the-badge&logo=typescript&logoColor=white)
 ![JAVASCRIPT](https://img.shields.io/badge/javascript-000000?style=for-the-badge&logo=javascript&logoColor=white)
-![GOLANG](https://img.shields.io/badge/typescript-000000?style=for-the-badge&logo=golang&logoColor=white)
+![GOLANG](https://img.shields.io/badge/golang-000000?style=for-the-badge&logo=golang&logoColor=white)
 ![REACT](https://img.shields.io/badge/react-000000?style=for-the-badge&logo=react&logoColor=white)
 ![ANGULAR](https://img.shields.io/badge/angular-000000?style=for-the-badge&logo=angular&logoColor=white)
 ![TAILWIND](https://img.shields.io/badge/tailwind-000000?style=for-the-badge&logo=tailwindcss&logoColor=white)
