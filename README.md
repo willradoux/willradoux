@@ -7,7 +7,9 @@
 
 Full stack Software Engineer from Salvador, Brazil. I came from design, with 5+ years of UI/UX, and today I build products and apps that solve real problems for communities, from the interface to the deploy.
 
-Technology only makes sense when it makes people's lives easier.
+> *Technology only makes sense when it makes people's lives easier.*
+
+[And here are my projects, organized into lists.](https://github.com/willradoux?tab=stars)
 
 #### What I do
 
