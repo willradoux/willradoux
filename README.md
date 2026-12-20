@@ -18,13 +18,6 @@ Full stack Software Engineer from Salvador, Brazil. I came from design, with 5+ 
 - APIs with NestJS and Express, shipped with Docker and CI/CD on my own VPS
 - AI-assisted development, orchestrating agents with Claude Code, Codex and OpenCode
 
-#### Projects
-
-- [**Screen**](https://github.com/willradoux/screen): screen, camera and mic streaming for the Acelera DEV community, without Discord's limits. Only people in the call can join.
-- [**AceleraPages**](https://github.com/AmrmDev/acelerapages): social network for the AceleraDev book club. I built the front-end.
-- [**Fluid UI**](https://github.com/willradoux/fluidui): open source motion library for React, with spring physics, a CLI and skills for AI agents.
-- [**Climinha**](https://github.com/willradoux/Climinha): weather forecast with a character that reacts to the weather.
-
 #### Stack
 
 ![TYPESCRIPT](https://img.shields.io/badge/typescript-000000?style=for-the-badge&logo=typescript&logoColor=white)
